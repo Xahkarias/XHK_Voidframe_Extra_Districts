@@ -1099,7 +1099,7 @@ decision_xhk_extraframe_add_cosmolathe = {
 
                             set_owner = fromfrom
                             set_controller = fromfrom
-                            create_pop = {
+                            create_pop_group = {
                                 species = owner_main_species
                             }
                             from = {

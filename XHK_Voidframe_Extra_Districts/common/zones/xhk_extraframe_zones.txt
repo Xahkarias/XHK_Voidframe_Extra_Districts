@@ -19,7 +19,7 @@ zone_xhk_extraframe_darkmatter = {
 
     max_buildings = 1
 
-    include = { #TODO make this better later
+    included_buildings = { #TODO make this better later
         all
     }
     excluded_building_sets = {
@@ -88,7 +88,7 @@ zone_xhk_extraframe_resort = {
     included_building_sets = {
         resort
     }
-    include = {
+    included_buildings = {
         building_holo_theatres
         building_hyper_entertainment_forum
         building_xeno_zoo
@@ -172,7 +172,7 @@ zone_xhk_extraframe_museum = {
 
 	max_buildings = 3
 
-	include = {    
+	included_buildings = {    
 		xeno_geology_holomuseum
 		aesthetic_wonders_holomuseum
 		galactic_history_holomuseum
@@ -284,7 +284,7 @@ zone_xhk_extraframe_mbrain = {
 
     max_buildings = 3
 
-    include = {
+    included_buildings = {
         building_giga_matrioshka_brain_uplink
         building_giga_matrioshka_brain_uplink_amalgamation
         building_giga_matrioshka_brain_uplink_anti_deviancy
@@ -339,7 +339,7 @@ zone_xhk_extraframe_cultobrium = {
     included_building_sets = {
         nuclei_soup
     }
-    include = {
+    included_buildings = {
         building_ssh_atomic_foundry
     }
 
