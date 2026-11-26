@@ -48,7 +48,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = no
             }
         }
-        job_test_subject_add = 25
+        job_test_subject_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
     triggered_planet_modifier = {
@@ -59,7 +59,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = yes
             }
         }
-        job_test_subject_drone_add = 25
+        job_test_subject_drone_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
 
@@ -72,7 +72,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = no
             }
         }
-        job_energy_thrall_add = 25
+        job_energy_thrall_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
     triggered_planet_modifier = {
@@ -83,7 +83,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = yes
             }
         }
-        job_drone_energy_thrall_add = 25
+        job_drone_energy_thrall_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
 
