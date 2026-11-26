@@ -16,7 +16,7 @@ building_cryovault = {
 
     allow = {
         OR = {
-            xhk_shared_trigger_can_build_cryovault = yes
+            is_planet_class = pc_giga_frameworld
             is_cold = yes
         }
     }
