@@ -2,10 +2,11 @@ hyperstructural_shipyard_uplink_xhk_dupe = {
 	icon = "GFX_spaceport_module_hyperstructural_shipyard"
 	construction_days = 0
 	ai_weight = { weight = 1500 }
+	category = sm_naval_support_cat
 
 	potential = {
 		exists = owner
-		solar_system = { any_system_planet = {
+		solar_system? = { any_system_planet = {
 			has_deposit = deposit_xhk_extraframe_hyperass
 		} }
 		is_orbital_ring = no
@@ -17,7 +18,7 @@ hyperstructural_shipyard_uplink_xhk_dupe = {
 				has_starbase_size >= starbase_starport
 				has_starbase_size >= acot_precusor_starbase
 				has_starbase_size >= acot_precusor_sigma_starbase
-				has_starbase_size >= acot_precusor_phanon_starbase
+				has_starbase_size >= acot_precusor_phanon_starcitadel
 				has_starbase_size >= acot_precusor_theta_starcitadel
 			}
 		}

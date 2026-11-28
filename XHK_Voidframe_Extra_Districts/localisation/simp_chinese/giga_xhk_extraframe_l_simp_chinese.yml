@@ -168,7 +168,7 @@
   
   decision_xhk_extraframe_absorb_iodizium:99 "Absorb Iodizium Deposit"
   decision_xhk_extraframe_absorb_iodizium_desc:99 "Tear out the Iodizium here, so that it can be harvested safely on the frame."
-  decision_xhk_extraframe_absorb_iodizium_effect:99 "Removes the Iodizium on this body, but adds 100 Iodizium miner jobs on the frameworld."
+  decision_xhk_extraframe_absorb_iodizium_effect:99 "Removes the Iodizium on this body, but adds Iodizium production directly to the frameworld."
   
   # bulk matter / sparble hydrogen
   decision_xhk_extraframe_add_bulk_matter_decompress:99 "Upgrade Bulk Matter Decompressor"

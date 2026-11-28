@@ -14,17 +14,29 @@ building_cryovault = {
         }
     }
 
+    prerequisites = {
+        "tech_cryovault"
+    }
+
+    show_tech_unlock_if = {
+        is_nomadic = no
+    }
+
     allow = {
         OR = {
-            xhk_shared_trigger_can_build_cryovault = yes
+            is_planet_class = pc_giga_frameworld
             is_cold = yes
         }
     }
 
     resources = {
         category = planet_buildings
-        cost = {
-            minerals = 300
+        inline_script = {
+            script = buildings/nomadic_cost_switcher
+            REGULAR_RESOURCE = minerals
+            NOMADIC_RESOURCE = alloys
+            COST = 300
+            NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
         }
         upkeep = {
             energy = 4

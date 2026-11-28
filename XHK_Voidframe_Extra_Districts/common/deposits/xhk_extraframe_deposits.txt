@@ -48,7 +48,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = no
             }
         }
-        job_test_subject_add = 25
+        job_test_subject_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
     triggered_planet_modifier = {
@@ -59,7 +59,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = yes
             }
         }
-        job_test_subject_drone_add = 25
+        job_test_subject_drone_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
 
@@ -72,7 +72,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = no
             }
         }
-        job_energy_thrall_add = 25
+        job_energy_thrall_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
     triggered_planet_modifier = {
@@ -83,7 +83,7 @@ deposit_xhk_extraframe_district_control = {
                 is_gestalt = yes
             }
         }
-        job_drone_energy_thrall_add = 25
+        job_drone_energy_thrall_add = 50
         multiplier = owner.value:giga_frameworld_outpost_count
     }
 
@@ -832,29 +832,14 @@ deposit_xhk_extraframe_iodizium_schlorp = {
     drop_weight = { weight = 0 }
     potential = { always = no }
 
-    triggered_planet_modifier = {
-        potential = {
-            exists = owner
-            owner = {
-                is_regular_empire = yes
-                has_technology = giga_tech_fusion_suppressor
+    resources = {
+        category = planet_deposits
+        produces = {
+            trigger = {
+                exists = owner
+                owner = { has_technology = giga_tech_fusion_suppressor }
             }
-        }
-        modifier = {
-            job_giga_iodizium_miner_add = 100
-        }
-    }
-
-    triggered_planet_modifier = {
-        potential = {
-            exists = owner
-            owner = {
-                is_gestalt = yes
-                has_technology = giga_tech_fusion_suppressor
-            }
-        }
-        modifier = {
-            job_giga_iodizium_mining_drone_add = 100
+            giga_sr_iodizium = 1
         }
     }
 }

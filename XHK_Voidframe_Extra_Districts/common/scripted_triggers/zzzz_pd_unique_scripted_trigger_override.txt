@@ -14,7 +14,11 @@ pd_can_have_floating_tech = {
 pd_can_have_crystal_tech = {
 	OR = {
 		any_owned_planet = {
-			has_modifier = pd_crystal
+			OR = {
+				has_modifier = pd_crystal
+				has_modifier = pd_dead_crystal
+				has_modifier = pd_living_crystal
+			}
 		}
 		capital_scope = {
 			OR = {
